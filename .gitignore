@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.DS_Store
+
+r_lib/
+venv/
+__pycache__/
+*.pyc
+data/raw/
+*.gz
+
+#vs code
+.vscode/
